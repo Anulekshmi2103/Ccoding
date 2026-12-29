@@ -1,20 +1,20 @@
 #include<stdio.h>
 int main()
 {
-  int num1,num2,num3;
+  int a,b,c;
 printf("enter three numbers:");
-scanf("%if%if%if",&num1,&num2,&num3);
-  if(num1>=num2&& num1>=num3)
+scanf("%if%if%if",&a,&b,&c);
+  if(a>=b&& a>=c)
   { 
-    printf("the gratest number is num1");
+    printf("the gratest number is a");
    }  
-  else if(num2>=num1&&num2>=num3)
+  else if(b>=a&&b>=c)
   {
-   printf("the greatest number is num2");
+   printf("the greatest number is b");
   }
   else
   {
-  printf("the greatest number is num3");
+  printf("the greatest number is c");
   } 
  return 0;
 }
